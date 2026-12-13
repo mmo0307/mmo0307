@@ -174,10 +174,6 @@ $ ./contact.sh --role "Full-Stack Engineer"
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/mykhailo-myshyn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://t.me/misha7737"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:m.misha030702@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0d1117&text=%2F%2F%20thanks%20for%20stopping%20by&fontColor=3fb950&fontSize=20&fontAlign=50&fontAlignY=50&stroke=3fb950&strokeWidth=2" width="100%" alt="thanks for stopping by" />
 
 </div>
