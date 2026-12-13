@@ -165,13 +165,6 @@ Full-Stack Engineer with **6+ years** of production experience building **React 
 
 ---
 
-```bash
-$ ./contact.sh --role "Full-Stack Engineer"
-> status: open to Full-Stack / Web3 / iGaming opportunities
-> connect: LinkedIn | Telegram | Email
-> exit 0
-```
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0d1117&text=%2F%2F%20thanks%20for%20stopping%20by&fontColor=3fb950&fontSize=20&fontAlign=50&fontAlignY=50&stroke=3fb950&strokeWidth=2" width="100%" alt="thanks for stopping by" />
