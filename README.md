@@ -1,15 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:6366f1,100:14b8a6&text=Mykhailo%20Myshyn&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Full-Stack%20Engineer%20%C2%B7%20Fintech%20%C2%B7%20Web3%20%C2%B7%20iGaming&descAlignY=60&descSize=18" alt="Mykhailo Myshyn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0d1117&text=%3E_%20full_stack_engineer&fontColor=3fb950&fontSize=40&fontAlign=50&fontAlignY=50&stroke=3fb950&strokeWidth=2" alt="full_stack_engineer" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=560&lines=TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;Fintech+%2F+Web3+%2F+DeFi+%2F+iGaming;AI-assisted+development+%F0%9F%A4%96;Based+in+Budapest+%F0%9F%87%AD%F0%9F%87%BA+%C2%B7+from+Dnipro+%F0%9F%87%BA%F0%9F%87%A6)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=3FB950&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+Mykhailo+Myshyn;%24+stack+--list+%E2%86%92+TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;%24+domains+%E2%86%92+Fintech+%7C+Web3+%7C+iGaming;%24+ai+--assist+%E2%86%92+Claude+Code+%7C+OpenAI)](https://git.io/typing-svg)
 
 <a href="https://www.linkedin.com/in/mykhailo-myshyn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://t.me/misha7737"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="mailto:m.misha030702@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=mmo0307&label=Profile%20views&color=6366f1&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=mmo0307&label=Profile%20views&color=3fb950&style=for-the-badge" alt="Profile views" />
 
 </div>
+
+```ts
+const developer = {
+  name: "Mykhailo Myshyn",
+  role: "Full-Stack Engineer",
+  experience: "6+ years",
+  domains: ["Fintech", "Web3 / DeFi", "iGaming"],
+  stack: ["TypeScript", "React", "Next.js", "Node.js", "NestJS"],
+  openToWork: true,
+} as const;
+```
 
 ---
 
@@ -140,16 +151,6 @@ Full-Stack Engineer with **6+ years** of production experience building **React 
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mmo0307&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmo0307&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-<br>
-<img src="https://streak-stats.demolab.com/?user=mmo0307&theme=tokyonight&hide_border=true" alt="Streak" />
-</div>
-
----
 
 ## 🎓 Education
 
