@@ -165,10 +165,19 @@ Full-Stack Engineer with **6+ years** of production experience building **React 
 
 ---
 
+```bash
+$ ./contact.sh --role "Full-Stack Engineer"
+> status: open to Full-Stack / Web3 / iGaming opportunities
+> connect: LinkedIn | Telegram | Email
+> exit 0
+```
+
 <div align="center">
 
-**Open to interesting Full-Stack / Web3 / iGaming opportunities. Let's talk.**
+<a href="https://www.linkedin.com/in/mykhailo-myshyn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://t.me/misha7737"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:m.misha030702@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:14b8a6,100:6366f1&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0d1117&text=%2F%2F%20thanks%20for%20stopping%20by&fontColor=3fb950&fontSize=20&fontAlign=50&fontAlignY=50&stroke=3fb950&strokeWidth=2" width="100%" alt="thanks for stopping by" />
 
 </div>
